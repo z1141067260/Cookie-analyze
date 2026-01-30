@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+
+<?import javafx.scene.control.TextField?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.analyze.cookie.controller.HelloController">
+    <top>
+        <MenuBar>
+            <Menu text="功能">
+                <MenuItem text="上传" />
+                <MenuItem text="下载" />
+            </Menu>
+        </MenuBar>
+    </top>
+    <center>
+        <VBox fx:id="upload">
+
+            <HBox>
+                <Button fx:id="button2" text="上传" onAction="#onUpload" />
+                <Button fx:id="button3" text="下载设置" onAction="#onDownload" />
+            </HBox>
+            <TableView fx:id="tableView">
+                <columns>
+                    <TableColumn fx:id="fileName" text="文件名"/>
+                    <TableColumn fx:id="filePath" text="文件路径"/>
+                    <TableColumn fx:id="fileSize" text="文件大小"/>
+                    <TableColumn fx:id="fileTime" text="上传进度"/>
+                    <TableColumn fx:id="fileType" text="任务类型"/>
+                    <TableColumn fx:id="fileStatus" text="上传状态"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>
+
+
+
+
